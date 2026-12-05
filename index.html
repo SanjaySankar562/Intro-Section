@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Intro</title>
+</head>
+
+<body>
+    <header>
+        <img class="logo" src="./assets/images/logo.svg" alt="snap's logo">
+        <img class="open-menu" src="./assets/images/icon-menu.svg" alt="open menu">
+
+        <nav>
+            <img class="close-menu" src="./assets/images/icon-close-menu.svg" alt="close menu">
+            <ul class="nav-links">
+                <li class="nav-link">
+                    <button>Features <img src="./assets/images/icon-arrow-down.svg" alt=""></button>
+                    <ul class="dropdown-list">
+                        <li class="dropdown-link">
+                            <a href="#" aria-label="todo-list">
+                                <img src="./assets/images/icon-todo.svg" alt="" aria-label="todo-list"> Todo List
+                            </a>
+                        </li>
+                        <li class="dropdown-link">
+                            <a href="#" aria-label="todo-list">
+                                <img src="./assets/images/icon-calendar.svg" alt=""> Calendar
+                            </a>
+                        </li>
+                        <li class="dropdown-link">
+                            <a href="#" aria-label="todo-list">
+                                <img src="./assets/images/icon-reminders.svg" alt=""> Reminders
+                            </a>
+                        </li>
+                        <li class="dropdown-link">
+                            <a href="#" aria-label="todo-list">
+                                <img src="./assets/images/icon-planning.svg" alt=""> Planning
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="nav-link">
+                    <button>Company <img src="./assets/images/icon-arrow-down.svg" alt=""></button>
+                    <ul class="dropdown-list">
+                        <li class="dropdown-link">
+                            <a href="#" aria-label="todo-list">
+                                <span>History</span>
+                            </a>
+                        </li>
+                        <li class="dropdown-link">
+                            <a href="#" aria-label="todo-list">
+                                <span>Our Team</span>
+                            </a>
+                        </li>
+                        <li class="dropdown-link">
+                            <a href="#" aria-label="todo-list">
+                                <span>Blog</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="nav-link"><a href="#">Careers</a></li>
+                <li class="nav-link"><a href="#">About</a></li>
+            </ul>
+            <div class="registration">
+                <button>Login</button>
+                <button>Register</button>
+            </div>
+        </nav>
+        <div class="overlay"></div>
+    </header>
+    <main>
+        <picture>
+            <source media="(min-width: 768px)" srcset="./assets/images/image-hero-desktop.png">
+            <img src="./assets/images/image-hero-mobile.png" alt="Hero illustration">
+        </picture>
+
+        <section class="text-content">
+            <h1>Make remote work</h1>
+            <p>Get your team in sync, no matter your location. Streamline processes, create team rituals, and watch productivity soar.</p>
+            <button>Learn more</button>
+            <div class="clients">
+                <img src="./assets/images/client-databiz.svg" alt="">
+                <img src="./assets/images/client-audiophile.svg" alt="">
+                <img src="./assets/images/client-meet.svg" alt="">
+                <img src="./assets/images/client-maker.svg" alt="">
+            </div>
+        </section>
+    </main>
+    <footer class="attribution">
+        <a href="https://crio.do" target="_blank">Crio.Do</a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
